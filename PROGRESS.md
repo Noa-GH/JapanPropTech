@@ -31,7 +31,7 @@ The MVP path is Blocks 0, 1, 2, 3 and 6. Auth (Block 4), TypeScript (Block 5) an
 ## Weekly log
 Newest first. Hours are rough.
 
-### Week 1 (starting 16 Dec 2026)
+### Week 1 (starting 18 Dec 2026)
 **Focus:** project setup and first commits (Block 0), then a first look at the data source docs.
 
 | Date | Hours | What I did | What confused me |
