@@ -36,7 +36,7 @@ Newest first. Hours are rough.
 
 | Date | Hours | What I did | What confused me |
 |---|---|---|---|
-| 18 Dec | | Applied for the MLIT reinfolib API key (step 0.1). Receipt confirmed; review takes up to 5 business days. | |
+| 18 Dec | 1 | Applied for the MLIT reinfolib API key (step 0.1). Receipt confirmed; review takes up to 5 business days. | The Public APIs they have might not be what I need for this project, but waiting on full access first. |
 
 **Week 1 total:** 0 / 8 h
 
