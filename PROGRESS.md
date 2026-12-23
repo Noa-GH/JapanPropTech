@@ -26,6 +26,7 @@ The MVP path is Blocks 0, 1, 2, 3 and 6. Auth (Block 4), TypeScript (Block 5) an
 | Date | Decision | Why |
 |---|---|---|
 | 2026-12-15 | Data source is still open: MLIT Real Estate Information Library (reinfolib) or e-Stat, Japan's national statistics portal | The Block 1 issues assumed reinfolib. I have used e-Stat before, but it is more enterprise-oriented. I'll read both sets of docs and pick whichever fits the MVP, and I may look elsewhere if neither does. |
+| 2026-12-23 | The data source is the MLIT Real Estate Information Library (reinfolib) API, and my API key has been granted access. This settles the 15 Dec question | It has the data the MVP needs: transaction prices, land prices, zoning and hazard layers. Sales are placed at the nearest station, so the app shows sales around stations |
 | 2026-12-15 | Each part of the codebase gets its own README (frontend, backend, plus utilities and technical deep dives) | Keeps documentation next to the code it describes. |
 
 ## Weekly log
@@ -41,5 +42,4 @@ Newest first. Hours are rough.
 **Week 1 total:** 0 / 8 h
 
 ## Open questions
-- Which API best supports the MVP: reinfolib, e-Stat, or something else?
 - What are the MVP's search inputs (address, municipality, map click)?

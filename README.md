@@ -1,7 +1,7 @@
 # JapanPropTech
 
 Type in a Japanese address and get a plain-English profile of the location around that building:
-what nearby property has sold for, what the land is zoned for, and whether it sits in a hazard zone.
+what property around the nearest stations has sold for, what the land is zoned for, and whether it sits in a hazard zone.
 
 > **Status:** early build. I'm relearning the MERN stack (MongoDB, Express, React, Node) by building this,
 > one block at a time. Follow along in [PROGRESS.md](PROGRESS.md) and the
@@ -32,11 +32,12 @@ The MVP answers one question: *"What is the area around this address like?"*
 1. **Address search.** Enter a Japanese address and the app finds its location
    (geocoded with the GSI 国土地理院 address search API).
 2. **Location profile** for that point, built from the MLIT Real Estate Information Library API:
-   - **Transaction prices:** recent sales nearby, with average price per m² by year.
+   - **Transaction prices:** recent sales around the nearest stations, with average price per m² by year.
+     MLIT places each sale at its nearest station, not at the property.
    - **Official land prices:** the nearest published land price points.
    - **Zoning:** what the land is zoned for, with English labels next to the Japanese terms.
    - **One risk or amenity layer:** flood zones or nearby schools.
-3. **Map view:** the building marker plus nearby transactions.
+3. **Map view:** the building marker plus nearby stations and their sales.
 4. **Server-side API:** every MLIT call goes through the Express backend, so the API key never reaches
    the browser. Responses are cached in MongoDB so repeat searches are fast and the API isn't overloaded.
 
