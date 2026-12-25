@@ -1,0 +1,15 @@
+{
+  "name": "@japan-proptech/server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Express API for Japan PropTech. The only part that holds the MLIT key.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "mongoose": "^9.13.6"
+  }
+}

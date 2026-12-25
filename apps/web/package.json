@@ -1,0 +1,7 @@
+{
+  "name": "@japan-proptech/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "React web app for Japan PropTech.",
+  "type": "module"
+}
